@@ -1,0 +1,37 @@
+# Backend - Java / Maven
+**/target/
+*.class
+*.log
+
+# Frontend - React
+**/node_modules/
+**/dist/
+**/build/
+**/coverage/
+
+# IntelliJ IDEA
+**/.idea/
+*.iml
+
+# VS Code
+**/.vscode/
+
+# Variables d'environnement
+.env
+.env.*
+!.env.example
+
+# Configurations locales sensibles
+**/application-local.properties
+**/application-local.yml
+**/secrets.properties
+
+# Certificats et clés privées
+*.pem
+*.key
+*.p12
+*.jks
+
+# Fichiers système
+.DS_Store
+Thumbs.db
